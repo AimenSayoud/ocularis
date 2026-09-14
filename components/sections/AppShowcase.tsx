@@ -16,6 +16,7 @@ import {
 } from 'lucide-react'
 import { playTactileClick } from '@/lib/sound'
 import { triggerHaptic } from '@/lib/haptics'
+import { useDesktopShortcuts } from '@/hooks/useDesktopShortcuts'
 
 interface ShowcaseStep {
   id: string
@@ -291,35 +292,26 @@ export function AppShowcase() {
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
-  // Desktop Keyboard Shortcuts (ArrowLeft / ArrowRight) when section is active in viewport
-  useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (
-        document.activeElement?.tagName === 'INPUT' ||
-        document.activeElement?.tagName === 'TEXTAREA' ||
-        document.activeElement?.getAttribute('contenteditable') === 'true'
-      ) {
-        return
-      }
-
-      if (!containerRef.current) return
-      const rect = containerRef.current.getBoundingClientRect()
-      const isVisible = rect.top < window.innerHeight * 0.75 && rect.bottom > window.innerHeight * 0.25
-
-      if (isVisible) {
-        if (e.key === 'ArrowRight') {
-          e.preventDefault()
+  // Desktop Keyboard Shortcuts (ArrowLeft / ArrowRight)
+  useDesktopShortcuts(
+    {
+      onNextScreen: () => {
+        if (!containerRef.current) return
+        const rect = containerRef.current.getBoundingClientRect()
+        if (rect.top < window.innerHeight * 0.75 && rect.bottom > window.innerHeight * 0.25) {
           goToNext()
-        } else if (e.key === 'ArrowLeft') {
-          e.preventDefault()
+        }
+      },
+      onPrevScreen: () => {
+        if (!containerRef.current) return
+        const rect = containerRef.current.getBoundingClientRect()
+        if (rect.top < window.innerHeight * 0.75 && rect.bottom > window.innerHeight * 0.25) {
           goToPrev()
         }
-      }
-    }
-
-    window.addEventListener('keydown', handleKeyDown)
-    return () => window.removeEventListener('keydown', handleKeyDown)
-  }, [activeIndex])
+      },
+    },
+    [activeIndex]
+  )
 
   // Mouse tilt on phone frame (Desktop)
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {

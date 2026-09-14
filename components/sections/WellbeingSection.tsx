@@ -43,9 +43,9 @@ export function WellbeingSection() {
 
   return (
     <section className="py-24 px-6 max-w-6xl mx-auto border-t border-[var(--border)]" id="wellbeing">
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12 items-center">
         {/* Left Column: Copy */}
-        <div className="lg:col-span-6 space-y-6">
+        <div className="md:col-span-6 space-y-6">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--card)] border border-[var(--border)] text-[11px] font-semibold text-[var(--moss)] uppercase tracking-wider">
             <Sparkles className="w-3.5 h-3.5" />
             <span>A Kinder Screen</span>
@@ -99,7 +99,7 @@ export function WellbeingSection() {
         </div>
 
         {/* Right Column: Switcher between Real App Screenshot & Interactive Simulator */}
-        <div className="lg:col-span-6 flex flex-col items-center">
+        <div className="md:col-span-6 flex flex-col items-center">
           {/* Toggle Button */}
           <div className="flex items-center gap-1 p-1 rounded-full bg-[var(--card)] border border-[var(--border)] mb-6 text-xs">
             <button

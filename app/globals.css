@@ -203,3 +203,8 @@ button:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Viewport Overflow Containment */
+.overflow-x-clip {
+  overflow-x: clip;
+}

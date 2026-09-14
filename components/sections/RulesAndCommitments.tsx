@@ -167,8 +167,8 @@ export function RulesAndCommitments() {
       </div>
 
       {/* Real App Strict Lock & Anti-Removal Feature Showcase */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center p-6 sm:p-8 md:p-10 rounded-2xl sm:rounded-3xl bg-[var(--card)] border border-[var(--border)]">
-        <div className="lg:col-span-7 space-y-4">
+      <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center p-6 sm:p-8 md:p-10 rounded-2xl sm:rounded-3xl bg-[var(--card)] border border-[var(--border)]">
+        <div className="md:col-span-7 space-y-4">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--background)] border border-[var(--border)] text-[10px] font-mono uppercase text-[var(--moss)]">
             <Lock className="w-3 h-3" />
             <span>Asymmetric Strict Lock</span>
@@ -196,7 +196,7 @@ export function RulesAndCommitments() {
         </div>
 
         {/* Real Screenshot Preview (Constrained to fit viewport) */}
-        <div className="lg:col-span-5 flex justify-center">
+        <div className="md:col-span-5 flex justify-center">
           <div className="relative h-[min(460px,56svh)] w-auto aspect-[9/19.5] max-w-[245px] mx-auto rounded-[36px] p-2 bg-gradient-to-b from-[#3a3e40] via-[#1a1c1d] to-[#0e1011] border border-[#484e51] shadow-2xl select-none">
             <div className="absolute top-3.5 left-1/2 -translate-x-1/2 w-2.5 h-2.5 rounded-full bg-black border border-[#2a2e30] z-20" />
             <div className="w-full h-full rounded-[28px] bg-[#0b0d0e] overflow-hidden relative shadow-inner">

@@ -16,6 +16,7 @@ import {
 import { SpotlightCard } from '../ui/SpotlightCard'
 import { playTactileClick, setSoundMuted, getSoundMuted } from '@/lib/sound'
 import { triggerHaptic } from '@/lib/haptics'
+import { useDesktopShortcuts } from '@/hooks/useDesktopShortcuts'
 
 type LeverType = 'delay' | 'friction' | 'salience' | 'substitution'
 
@@ -101,50 +102,29 @@ export function InteractiveDemo() {
   }
 
   // Desktop keyboard shortcuts: 1-4 for levers, Space for replay, M for sound
-  useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (
-        document.activeElement?.tagName === 'INPUT' ||
-        document.activeElement?.tagName === 'TEXTAREA' ||
-        document.activeElement?.getAttribute('contenteditable') === 'true'
-      ) {
-        return
-      }
-
-      const simulatorEl = document.getElementById('simulator')
-      if (!simulatorEl) return
-      const rect = simulatorEl.getBoundingClientRect()
-      const isVisible = rect.top < window.innerHeight * 0.8 && rect.bottom > window.innerHeight * 0.2
-
-      if (isVisible) {
-        if (e.key === '1') {
-          e.preventDefault()
-          handleSelectLever('delay')
-        } else if (e.key === '2') {
-          e.preventDefault()
-          handleSelectLever('friction')
-        } else if (e.key === '3') {
-          e.preventDefault()
-          handleSelectLever('salience')
-        } else if (e.key === '4') {
-          e.preventDefault()
-          handleSelectLever('substitution')
-        } else if (e.code === 'Space') {
-          e.preventDefault()
+  useDesktopShortcuts(
+    {
+      onSelectLever: (num) => {
+        const simulatorEl = document.getElementById('simulator')
+        if (!simulatorEl) return
+        const rect = simulatorEl.getBoundingClientRect()
+        if (rect.top < window.innerHeight * 0.8 && rect.bottom > window.innerHeight * 0.2) {
+          const levers: LeverType[] = ['delay', 'friction', 'salience', 'substitution']
+          handleSelectLever(levers[num - 1])
+        }
+      },
+      onReplay: () => {
+        const simulatorEl = document.getElementById('simulator')
+        if (!simulatorEl) return
+        const rect = simulatorEl.getBoundingClientRect()
+        if (rect.top < window.innerHeight * 0.8 && rect.bottom > window.innerHeight * 0.2) {
           resetDemo()
         }
-      }
-
-      // Global 'm' to mute/unmute audio
-      if (e.key === 'm' || e.key === 'M') {
-        e.preventDefault()
-        toggleSound()
-      }
-    }
-
-    window.addEventListener('keydown', handleKeyDown)
-    return () => window.removeEventListener('keydown', handleKeyDown)
-  }, [soundEnabled])
+      },
+      onToggleMute: toggleSound,
+    },
+    [soundEnabled]
+  )
 
   return (
     <section className="py-24 px-6 border-t border-[var(--border)] relative" id="simulator">
