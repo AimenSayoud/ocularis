@@ -49,7 +49,7 @@ export function Footer() {
               </span>
               <ul className="space-y-1.5">
                 <li><Link href="/privacy" className="hover:text-[var(--foreground)] transition-colors">Privacy Policy</Link></li>
-                <li><a href="mailto:hello@ocularis.app" className="hover:text-[var(--foreground)] transition-colors">Support</a></li>
+                <li><a href="mailto:aimennsayoud@gmail.com" className="hover:text-[var(--foreground)] transition-colors">Support</a></li>
               </ul>
             </div>
           </div>

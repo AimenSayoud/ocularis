@@ -156,7 +156,7 @@ export default function PrivacyPage() {
               If you have any questions or require clarification regarding our privacy practices or Android permission usage, please reach out directly:
             </p>
             <p className="p-4 rounded-xl bg-[var(--card)] border border-[var(--border)] font-mono text-xs text-[var(--moss)]">
-              Email: hello@ocularis.app
+              Email: <a href="mailto:aimennsayoud@gmail.com" className="hover:underline">aimennsayoud@gmail.com</a>
             </p>
           </section>
         </div>
