@@ -17,7 +17,7 @@ import { Footer } from '@/components/sections/Footer'
 import { IosWaitlistModal } from '@/components/sections/IosWaitlistModal'
 import { MobileFloatingDock } from '@/components/mobile/MobileFloatingDock'
 
-const androidHref = 'https://play.google.com/store'
+const androidHref = 'https://play.google.com/store/apps/details?id=dev.ocularis.app'
 
 export default function Page() {
   const [isIosModalOpen, setIsIosModalOpen] = useState(false)

@@ -49,6 +49,7 @@ export function Footer() {
               </span>
               <ul className="space-y-1.5">
                 <li><Link href="/privacy" className="hover:text-[var(--foreground)] transition-colors">Privacy Policy</Link></li>
+                <li><a href="https://github.com/AimenSayoud/eye" target="_blank" rel="noreferrer" className="hover:text-[var(--foreground)] transition-colors">Open Source (Android)</a></li>
                 <li><a href="mailto:aimennsayoud@gmail.com" className="hover:text-[var(--foreground)] transition-colors">Support</a></li>
               </ul>
             </div>

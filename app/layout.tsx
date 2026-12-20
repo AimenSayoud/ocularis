@@ -32,6 +32,14 @@ export const metadata: Metadata = {
       'Digital wellbeing, without the drama. Gentle behavioral levers that protect your attention without turning your day into a performance.',
     url: 'https://ocularis.app',
     siteName: 'Ocularis',
+    images: [
+      {
+        url: '/cover.jpg',
+        width: 1280,
+        height: 720,
+        alt: 'Ocularis — Intentional Focus & Eye Care for Android',
+      },
+    ],
     locale: 'en_US',
     type: 'website',
   },
@@ -39,6 +47,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Ocularis — Use your phone with intention',
     description: 'Digital wellbeing, without the drama. 100% on-device and private.',
+    images: ['/cover.jpg'],
   },
 }
 
