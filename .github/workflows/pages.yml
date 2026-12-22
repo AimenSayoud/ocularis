@@ -1,4 +1,4 @@
-name: Deploy Ocularis Showcase
+name: Deploy Solbrim Showcase
 
 on:
   push:
@@ -27,7 +27,7 @@ jobs:
         run: npm ci
       - name: Build static export for GitHub Pages
         env:
-          NEXT_PUBLIC_BASE_PATH: /ocularis
+          NEXT_PUBLIC_BASE_PATH: /solbrim
         run: npm run build
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
