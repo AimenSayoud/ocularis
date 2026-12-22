@@ -5,7 +5,7 @@ export function Approach() {
   return (
     <section className="py-24 px-6 max-w-4xl mx-auto" id="approach">
       <div className="space-y-8 text-center md:text-left">
-        <p className="eyebrow">The Ocularis approach</p>
+        <p className="eyebrow">The Solbrim approach</p>
         
         <h2 className="text-fluid-h2 font-serif font-normal tracking-tight text-[var(--foreground)]">
           No scores. No shame.<br />
@@ -21,7 +21,7 @@ export function Approach() {
               Most productivity tools treat you like an unruly child — locking screens, issuing demerits, or guilt-tripping you over broken streaks. When life gets complicated, that pressure leads to resentment and uninstalling the app.
             </p>
             <p className="text-sm text-[var(--muted)]">
-              Ocularis gives you quiet tools to notice the moment, interrupt the reflex, and come back to what matters — on your own terms.
+              Solbrim gives you quiet tools to notice the moment, interrupt the reflex, and come back to what matters — on your own terms.
             </p>
           </div>
 
@@ -32,7 +32,7 @@ export function Approach() {
                 <span>The Anti-Streak Rule</span>
               </div>
               <p className="text-xs text-[var(--muted)] leading-relaxed">
-                No red badges when life happens. Ocularis measures weekly flow and consistency, not fragile 100-day chains that induce guilt.
+                No red badges when life happens. Solbrim measures weekly flow and consistency, not fragile 100-day chains that induce guilt.
               </p>
             </div>
 
@@ -52,7 +52,7 @@ export function Approach() {
                 <span>100% Private & Local</span>
               </div>
               <p className="text-xs text-[var(--muted)] leading-relaxed">
-                Your screen habits are deeply personal. Ocularis runs completely on your device with zero cloud telemetry.
+                Your screen habits are deeply personal. Solbrim runs completely on your device with zero cloud telemetry.
               </p>
             </div>
           </div>

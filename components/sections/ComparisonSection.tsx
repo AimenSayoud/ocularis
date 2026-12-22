@@ -47,11 +47,11 @@ export function ComparisonSection() {
       <div className="text-center max-w-2xl mx-auto mb-16">
         <p className="eyebrow mb-2">Honest Comparison</p>
         <h2 className="text-fluid-h2 font-serif font-normal tracking-tight mb-4 text-[var(--foreground)]">
-          Why Ocularis feels<br />
+          Why Solbrim feels<br />
           <em className="text-[var(--moss)] not-italic italic">completely different.</em>
         </h2>
         <p className="text-sm text-[var(--muted)] leading-relaxed">
-          Most apps treat you as someone who needs to be disciplined. Ocularis is designed for thoughtful adults seeking quiet sovereignty over their own time.
+          Most apps treat you as someone who needs to be disciplined. Solbrim is designed for thoughtful adults seeking quiet sovereignty over their own time.
         </p>
       </div>
 
@@ -72,7 +72,7 @@ export function ComparisonSection() {
               <th className="py-4 px-4 text-xs font-semibold text-[var(--moss)] bg-[var(--card)] rounded-t-2xl w-1/4 border-t border-x border-[var(--border)]">
                 <span className="flex items-center gap-1.5 font-bold">
                   <Sparkles className="w-3.5 h-3.5 text-[var(--moss)]" />
-                  Ocularis
+                  Solbrim
                 </span>
               </th>
             </tr>
@@ -122,12 +122,12 @@ export function ComparisonSection() {
               </span>
             </div>
 
-            {/* Ocularis Highlight */}
+            {/* Solbrim Highlight */}
             <div className="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--moss)]/30 flex items-start gap-2.5 shadow-inner">
               <Sparkles className="w-4 h-4 text-[var(--moss)] shrink-0 mt-0.5" />
               <div>
                 <span className="text-[11px] font-bold font-mono uppercase tracking-wider text-[var(--moss)] block mb-0.5">
-                  Ocularis
+                  Solbrim
                 </span>
                 <span className="text-xs text-[var(--foreground)] font-medium leading-relaxed">
                   {item.ocularis}

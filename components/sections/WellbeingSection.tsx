@@ -61,7 +61,7 @@ export function WellbeingSection() {
           </p>
 
           <p className="text-sm text-[var(--muted)] leading-relaxed">
-            Ocularis treats rest as an essential biological rhythm. Based on the 20-20-20 rule, it tracks break adherence, delivers haptic vibration cues, and audits which apps cause the highest visual fatigue.
+            Solbrim treats rest as an essential biological rhythm. Based on the 20-20-20 rule, it tracks break adherence, delivers haptic vibration cues, and audits which apps cause the highest visual fatigue.
           </p>
 
           {/* Eye Care Highlights from real app settings */}
@@ -137,7 +137,7 @@ export function WellbeingSection() {
               <div className="w-full h-full rounded-[32px] bg-[#0b0d0e] overflow-hidden relative shadow-inner">
                 <Image
                   src="/screenshots/app-eye-rest.png"
-                  alt="Ocularis 20-20-20 Eye Rest and Compliance tracking screen"
+                  alt="Solbrim 20-20-20 Eye Rest and Compliance tracking screen"
                   fill
                   sizes="(max-width: 768px) 240px, 260px"
                   className="object-cover object-top"

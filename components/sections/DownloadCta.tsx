@@ -1,13 +1,14 @@
 import React from 'react'
-import { ArrowUpRight, Smartphone, ShieldCheck } from 'lucide-react'
+import { ArrowUpRight, Download, Smartphone, ShieldCheck } from 'lucide-react'
 import { Mark } from '../ui/Mark'
 
 interface DownloadCtaProps {
   androidHref: string
+  apkHref: string
   onOpenIosModal: () => void
 }
 
-export function DownloadCta({ androidHref, onOpenIosModal }: DownloadCtaProps) {
+export function DownloadCta({ androidHref, apkHref, onOpenIosModal }: DownloadCtaProps) {
   return (
     <section className="py-28 px-6 border-t border-[var(--border)] relative overflow-hidden" id="download">
       {/* Subtle Background Radial Glow */}
@@ -27,7 +28,7 @@ export function DownloadCta({ androidHref, onOpenIosModal }: DownloadCtaProps) {
         </h2>
 
         <p className="text-base text-[var(--ink-soft)] max-w-xl leading-relaxed mb-10">
-          Ocularis is available now for Android. Start with one small intention, quiet the noise, and let the rest of your day stay yours.
+          Solbrim is available now for Android. Start with one small intention, quiet the noise, and let the rest of your day stay yours.
         </p>
 
         {/* Buttons */}
@@ -40,6 +41,16 @@ export function DownloadCta({ androidHref, onOpenIosModal }: DownloadCtaProps) {
           >
             <span>Get it on Google Play</span>
             <ArrowUpRight className="w-4 h-4" />
+          </a>
+
+          <a
+            className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full border border-[var(--border)] bg-[var(--card)]/60 hover:bg-[var(--card)] text-xs font-semibold text-[var(--foreground)] transition-colors w-full sm:w-auto"
+            href={apkHref}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <Download className="w-3.5 h-3.5 text-[var(--moss)]" />
+            <span>Download APK (GitHub)</span>
           </a>
 
           <button

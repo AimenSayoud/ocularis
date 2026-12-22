@@ -142,7 +142,7 @@ export function InteractiveDemo() {
           </h2>
 
           <p className="text-sm text-[var(--muted)] leading-relaxed">
-            Conventional blockers slam a brick wall into your face. Ocularis gives you four gentle mechanisms to interrupt impulse without drama or guilt.
+            Conventional blockers slam a brick wall into your face. Solbrim gives you four gentle mechanisms to interrupt impulse without drama or guilt.
           </p>
 
           {/* Sound Toggle Pill */}
@@ -316,7 +316,7 @@ export function InteractiveDemo() {
                 {/* Phone Header */}
                 <div className="w-full flex justify-between items-center text-[10px] text-[#788082] z-10 pt-0.5 shrink-0">
                   <span>9:41</span>
-                  <span className="font-mono text-[9px] uppercase tracking-wider text-[var(--moss)]">Ocularis Guard</span>
+                  <span className="font-mono text-[9px] uppercase tracking-wider text-[var(--moss)]">Solbrim Guard</span>
                   <span>100%</span>
                 </div>
 
@@ -510,7 +510,7 @@ export function InteractiveDemo() {
 
                 {/* Phone Bottom Footer */}
                 <div className="w-full z-10 border-t border-[#1f2325] pt-1.5 text-[9px] text-[#788082] shrink-0">
-                  Ocularis 100% On-Device · Zero Lockout Panic
+                  Solbrim 100% On-Device · Zero Lockout Panic
                 </div>
               </div>
             </div>

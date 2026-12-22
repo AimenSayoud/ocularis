@@ -15,7 +15,7 @@ export function HowItWorks() {
     {
       num: '03',
       title: 'Return to your day',
-      desc: 'Let Ocularis quietly hold the line in the background with zero battery drain and zero guilt loops while you get on with real life.',
+      desc: 'Let Solbrim quietly hold the line in the background with zero battery drain and zero guilt loops while you get on with real life.',
     },
   ]
 
@@ -29,7 +29,7 @@ export function HowItWorks() {
           <em className="text-[var(--moss)] not-italic italic">More living.</em>
         </h2>
         <p className="text-sm text-[var(--muted)] mt-3">
-          Setting up Ocularis takes less than two minutes. No complex dashboards to configure or maintain.
+          Setting up Solbrim takes less than two minutes. No complex dashboards to configure or maintain.
         </p>
       </div>
 

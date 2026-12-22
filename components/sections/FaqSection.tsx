@@ -13,24 +13,24 @@ export function FaqSection() {
 
   const faqs: FaqItem[] = [
     {
-      q: 'Will Ocularis ever lock me out in an emergency?',
-      a: 'Never. Unlike aggressive blockers with un-cancellable "Strict Modes", Ocularis never locks your phone or denies access to emergency calls, navigation, or critical communications. Ocularis introduces mindful delay and conscious intention, not hostage situations.',
+      q: 'Will Solbrim ever lock me out in an emergency?',
+      a: 'Never. Unlike aggressive blockers with un-cancellable "Strict Modes", Solbrim never locks your phone or denies access to emergency calls, navigation, or critical communications. Solbrim introduces mindful delay and conscious intention, not hostage situations.',
     },
     {
-      q: 'How does Ocularis differ from built-in Android or Apple Screen Time?',
-      a: 'Built-in OS screen time tools are passive: they show charts after you’ve already lost hours, and their basic limits are easily bypassed with a single reflex tap ("Ignore limit for today"). Ocularis operates at the exact neurological trigger point — intercepting the impulse with a 3-second breathing delay or intention check before your attention is hijacked.',
+      q: 'How does Solbrim differ from built-in Android or Apple Screen Time?',
+      a: 'Built-in OS screen time tools are passive: they show charts after you’ve already lost hours, and their basic limits are easily bypassed with a single reflex tap ("Ignore limit for today"). Solbrim operates at the exact neurological trigger point — intercepting the impulse with a 3-second breathing delay or intention check before your attention is hijacked.',
     },
     {
-      q: 'Does Ocularis track my data or require an account?',
-      a: 'No. Ocularis has an uncompromising offline-first, zero-telemetry architecture. All rules, limits, and usage analytics reside exclusively in your phone’s secure local storage. We have no user accounts, no analytics tracking, and no external servers.',
+      q: 'Does Solbrim track my data or require an account?',
+      a: 'No. Solbrim has an uncompromising offline-first, zero-telemetry architecture. All rules, limits, and usage analytics reside exclusively in your phone’s secure local storage. We have no user accounts, no analytics tracking, and no external servers.',
     },
     {
       q: 'What happens if I break a rule or slip up?',
-      a: 'Nothing punitive. Ocularis rejects the toxic guilt cycle and fragile "streak" mechanics of conventional habit trackers. When life happens, your progress isn’t wiped out. We measure weekly rhythm and rolling consistency, not fragile perfection.',
+      a: 'Nothing punitive. Solbrim rejects the toxic guilt cycle and fragile "streak" mechanics of conventional habit trackers. When life happens, your progress isn’t wiped out. We measure weekly rhythm and rolling consistency, not fragile perfection.',
     },
     {
-      q: 'Does running Ocularis drain my phone’s battery?',
-      a: 'Virtually zero impact. Unlike blockers that run local VPNs or heavy background location scans, Ocularis uses event-driven system triggers that wake only for milliseconds when a designated app is opened in the foreground, then immediately return to sleep.',
+      q: 'Does running Solbrim drain my phone’s battery?',
+      a: 'Virtually zero impact. Unlike blockers that run local VPNs or heavy background location scans, Solbrim uses event-driven system triggers that wake only for milliseconds when a designated app is opened in the foreground, then immediately return to sleep.',
     },
     {
       q: 'Is an iOS / iPhone version coming?',
@@ -52,7 +52,7 @@ export function FaqSection() {
           <em className="text-[var(--moss)] not-italic italic">questions.</em>
         </h2>
         <p className="text-sm text-[var(--muted)] leading-relaxed">
-          Everything you need to know about our philosophy, privacy model, and how Ocularis works.
+          Everything you need to know about our philosophy, privacy model, and how Solbrim works.
         </p>
       </div>
 

@@ -53,7 +53,7 @@ export function RulesAndCommitments() {
           <em className="text-[var(--moss)] not-italic italic">when they point somewhere.</em>
         </h2>
         <p className="text-sm text-[var(--muted)] mt-3 leading-relaxed">
-          Traditional app blockers only tell you what to stop. Ocularis balances restraint with the generative commitments that give your day real meaning.
+          Traditional app blockers only tell you what to stop. Solbrim balances restraint with the generative commitments that give your day real meaning.
         </p>
       </div>
 
@@ -180,7 +180,7 @@ export function RulesAndCommitments() {
           </h3>
 
           <p className="text-xs sm:text-sm text-[var(--ink-soft)] leading-relaxed">
-            Most people bypass app blockers in moments of craving because conventional tools trap them or make it too easy to quit. Ocularis introduces an ingenious asymmetric principle: you can always make your focus stricter at any moment, but loosening rules is frozen until your chosen duration expires (+1d, +3d, +1w, +1mo).
+            Most people bypass app blockers in moments of craving because conventional tools trap them or make it too easy to quit. Solbrim introduces an ingenious asymmetric principle: you can always make your focus stricter at any moment, but loosening rules is frozen until your chosen duration expires (+1d, +3d, +1w, +1mo).
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
@@ -202,7 +202,7 @@ export function RulesAndCommitments() {
             <div className="w-full h-full rounded-[28px] bg-[#0b0d0e] overflow-hidden relative shadow-inner">
               <Image
                 src="/screenshots/app-strict-lock.png"
-                alt="Ocularis Strict Lock configuration screen"
+                alt="Solbrim Strict Lock configuration screen"
                 fill
                 sizes="(max-width: 768px) 230px, 250px"
                 className="object-cover object-top"

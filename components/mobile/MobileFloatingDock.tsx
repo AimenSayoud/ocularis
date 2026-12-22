@@ -218,7 +218,7 @@ export function MobileFloatingDock({ onOpenIosModal }: MobileFloatingDockProps) 
             <div className="flex items-center justify-between pb-3 border-b border-white/10 mb-3">
               <div className="flex items-center gap-2">
                 <Sparkles className="w-4 h-4 text-[var(--moss)]" />
-                <span className="font-serif text-base text-[var(--foreground)]">Ocularis Navigation</span>
+                <span className="font-serif text-base text-[var(--foreground)]">Solbrim Navigation</span>
               </div>
               <button
                 onClick={() => {

@@ -96,10 +96,10 @@ export function Navbar({ onOpenIosModal, androidHref }: NavbarProps) {
           href="#top"
           onClick={() => playTactileClick('soft')}
           className="brand flex items-center gap-2.5 font-semibold text-lg tracking-tight hover:opacity-90 transition-opacity"
-          aria-label="Ocularis home"
+          aria-label="Solbrim home"
         >
           <Mark size="sm" />
-          <span>ocularis</span>
+          <span>solbrim</span>
         </Link>
 
         {/* Desktop Navigation with Sliding Pill Scroll-Spy */}

@@ -32,7 +32,7 @@ export function LeversSection() {
       num: '04',
       title: 'Substitution',
       subtitle: 'Kinder Alternatives',
-      desc: 'Impulse is often thirst, fatigue, or boredom in disguise. Ocularis gives you instant one-tap alternatives: read, step outside, drink water, or rest your eyes.',
+      desc: 'Impulse is often thirst, fatigue, or boredom in disguise. Solbrim gives you instant one-tap alternatives: read, step outside, drink water, or rest your eyes.',
       icon: Shuffle,
     },
   ]
@@ -47,7 +47,7 @@ export function LeversSection() {
           <em className="text-[var(--moss)] not-italic italic">the pause possible.</em>
         </h2>
         <p className="text-sm text-[var(--muted)] mt-3 leading-relaxed">
-          Behavioral scientists know that brute-force deprivation backfires. Ocularis uses subtle behavioral levers to return agency back into your hands.
+          Behavioral scientists know that brute-force deprivation backfires. Solbrim uses subtle behavioral levers to return agency back into your hands.
         </p>
       </div>
 

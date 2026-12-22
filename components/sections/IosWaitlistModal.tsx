@@ -66,13 +66,13 @@ export function IosWaitlistModal({ isOpen, onClose }: IosWaitlistModalProps) {
         </div>
 
         <h3 id="ios-modal-title" className="text-2xl font-serif font-normal tracking-tight mb-2">
-          {submitted ? 'You’re on the list.' : 'Be first when Ocularis lands on iOS.'}
+          {submitted ? 'You’re on the list.' : 'Be first when Solbrim lands on iOS.'}
         </h3>
 
         <p className="text-xs text-[var(--muted)] leading-relaxed mb-6">
           {submitted
             ? 'Thank you for your interest. We will notify you as soon as our TestFlight beta opens.'
-            : 'We are engineering Ocularis with Apple’s native Screen Time API for zero battery impact and total on-device privacy. Enter your email for early beta access.'}
+            : 'We are engineering Solbrim with Apple’s native Screen Time API for zero battery impact and total on-device privacy. Enter your email for early beta access.'}
         </p>
 
         {submitted ? (

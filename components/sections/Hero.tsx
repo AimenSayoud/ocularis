@@ -2,14 +2,15 @@
 
 import React from 'react'
 import Image from 'next/image'
-import { ArrowUpRight, ArrowDown, ShieldCheck, Sparkles, Smartphone, Eye, Headphones } from 'lucide-react'
+import { ArrowUpRight, Download, ShieldCheck, Sparkles, Smartphone, Eye, Headphones } from 'lucide-react'
 
 interface HeroProps {
   androidHref: string
+  apkHref: string
   onOpenIosModal: () => void
 }
 
-export function Hero({ androidHref, onOpenIosModal }: HeroProps) {
+export function Hero({ androidHref, apkHref, onOpenIosModal }: HeroProps) {
   return (
     <section className="relative max-w-6xl mx-auto px-6 pt-12 pb-20 md:pt-20 md:pb-28 overflow-hidden" id="top">
       <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12 items-center">
@@ -27,7 +28,7 @@ export function Hero({ androidHref, onOpenIosModal }: HeroProps) {
           </h1>
 
           <p className="text-base sm:text-lg text-[var(--ink-soft)] max-w-xl leading-relaxed mb-8">
-            Ocularis helps you use your phone deliberately — with gentle boundaries, positive commitments, built-in soundscapes, and physical eye care that protect your attention without guilt or shame.
+            Solbrim helps you use your phone deliberately — with gentle boundaries, positive commitments, built-in soundscapes, and physical eye care that protect your attention without guilt or shame.
           </p>
 
           <div className="flex flex-wrap items-center gap-3.5 mb-10">
@@ -39,6 +40,15 @@ export function Hero({ androidHref, onOpenIosModal }: HeroProps) {
             >
               <span>Get on Google Play</span>
               <ArrowUpRight className="w-4 h-4" />
+            </a>
+            <a
+              className="inline-flex items-center gap-2 px-5 py-3.5 rounded-full bg-[var(--card)] border border-[var(--border)] text-sm font-semibold text-[var(--foreground)] hover:border-[var(--moss)]/50 transition-colors shadow-sm"
+              href={apkHref}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <Download className="w-4 h-4 text-[var(--moss)]" />
+              <span>Download APK</span>
             </a>
             <button
               onClick={onOpenIosModal}
@@ -101,7 +111,7 @@ export function Hero({ androidHref, onOpenIosModal }: HeroProps) {
             <div className="w-full h-full rounded-[32px] bg-[#0b0d0e] border border-[#1f2325] overflow-hidden relative shadow-inner">
               <Image
                 src="/screenshots/app-today.png"
-                alt="Ocularis Android App Home Screen showing screen time ring, positive commitments, and eye care toggle"
+                alt="Solbrim Android App Home Screen showing screen time ring, positive commitments, and eye care toggle"
                 fill
                 sizes="(max-width: 768px) 240px, 260px"
                 className="object-cover object-top"

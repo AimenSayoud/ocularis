@@ -18,6 +18,7 @@ import { IosWaitlistModal } from '@/components/sections/IosWaitlistModal'
 import { MobileFloatingDock } from '@/components/mobile/MobileFloatingDock'
 
 const androidHref = 'https://play.google.com/store/apps/details?id=dev.ocularis.app'
+const apkHref = 'https://github.com/AimenSayoud/solbrim-android/releases/latest'
 
 export default function Page() {
   const [isIosModalOpen, setIsIosModalOpen] = useState(false)
@@ -43,6 +44,7 @@ export default function Page() {
         {/* Hero Section with Real App Screenshot in Hardware Frame */}
         <Hero
           androidHref={androidHref}
+          apkHref={apkHref}
           onOpenIosModal={() => setIsIosModalOpen(true)}
         />
 
@@ -76,6 +78,7 @@ export default function Page() {
         {/* Bottom CTA */}
         <DownloadCta
           androidHref={androidHref}
+          apkHref={apkHref}
           onOpenIosModal={() => setIsIosModalOpen(true)}
         />
       </main>
