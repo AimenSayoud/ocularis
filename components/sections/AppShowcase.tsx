@@ -39,7 +39,7 @@ const STEPS: ShowcaseStep[] = [
     title: 'Your daily center of gravity.',
     subtitle: 'Everything at a calm glance: screen time distribution, positive commitments, and eye care status.',
     quote: '5h 41m screen time today · Tap to cycle top apps',
-    image: '/screenshots/app-today.png',
+    image: `${process.env.NEXT_PUBLIC_BASE_PATH || ''}/screenshots/app-today.png`,
     alt: 'Solbrim Today Dashboard with circular screen time gauge and DO commitments',
     badge: 'Multi-Segment Ring',
     highlights: [
@@ -64,7 +64,7 @@ const STEPS: ShowcaseStep[] = [
     title: 'What you are choosing to pursue.',
     subtitle: 'App blockers only preach restraint. Solbrim champions positive intent with direct app launching.',
     quote: 'What you meant to do, as opposed to what you meant not to.',
-    image: '/screenshots/app-commitments.png',
+    image: `${process.env.NEXT_PUBLIC_BASE_PATH || ''}/screenshots/app-commitments.png`,
     alt: 'Solbrim Commitments screen showing positive daily goals and direct app launch buttons',
     badge: 'Intentional Launchers',
     highlights: [
@@ -89,7 +89,7 @@ const STEPS: ShowcaseStep[] = [
     title: 'Gentle friction, right in the flow.',
     subtitle: 'A discreet floating capsule keeps you aware while inside apps, with customizable pause buffers.',
     quote: 'Island timer: Test 5s, 10s, 15s, 30s, or 60s friction delays',
-    image: '/screenshots/app-island-focus-modes.png',
+    image: `${process.env.NEXT_PUBLIC_BASE_PATH || ''}/screenshots/app-island-focus-modes.png`,
     alt: 'Solbrim Island Timer and Focus Modes screen with floating HUD capsule',
     badge: '5s–60s Delay Buffer',
     highlights: [
@@ -114,7 +114,7 @@ const STEPS: ShowcaseStep[] = [
     title: 'Deep work with acoustic calm.',
     subtitle: 'Built-in audio environments engineered to anchor your attention during timed focus blocks.',
     quote: 'Focus Mode · 1h 29m remaining · 🎧 Brown Noise & 40 Hz Beats',
-    image: '/screenshots/app-focus-mode.png',
+    image: `${process.env.NEXT_PUBLIC_BASE_PATH || ''}/screenshots/app-focus-mode.png`,
     alt: 'Solbrim Focus Mode with integrated audio soundscape player',
     badge: 'Brown Noise Audio',
     highlights: [
@@ -139,7 +139,7 @@ const STEPS: ShowcaseStep[] = [
     title: 'Physical relief for screen strain.',
     subtitle: 'Comprehensive eye rest tracking based on the ophthalmologist-recommended 20-20-20 rule.',
     quote: 'Twenty minutes of use, twenty seconds of rest. Both are yours to change.',
-    image: '/screenshots/app-eye-rest.png',
+    image: `${process.env.NEXT_PUBLIC_BASE_PATH || ''}/screenshots/app-eye-rest.png`,
     alt: 'Solbrim Eye Rest and Compliance screen showing 20-20-20 adherence timeline',
     badge: 'Haptic Buzz Alerts',
     highlights: [
@@ -164,7 +164,7 @@ const STEPS: ShowcaseStep[] = [
     title: 'Metrics that measure what counts.',
     subtitle: 'Replaces vanity statistics with device pick-ups and concrete reclaimed hours.',
     quote: 'Ranked by minutes moved, not by percentage — a 300% rise on four minutes is noise.',
-    image: '/screenshots/app-stats-what-changed.png',
+    image: `${process.env.NEXT_PUBLIC_BASE_PATH || ''}/screenshots/app-stats-what-changed.png`,
     alt: 'Solbrim What Changed screen showing hours reclaimed from specific apps',
     badge: 'Pick-ups Counter',
     highlights: [

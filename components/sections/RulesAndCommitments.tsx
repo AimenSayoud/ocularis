@@ -201,7 +201,7 @@ export function RulesAndCommitments() {
             <div className="absolute top-3.5 left-1/2 -translate-x-1/2 w-2.5 h-2.5 rounded-full bg-black border border-[#2a2e30] z-20" />
             <div className="w-full h-full rounded-[28px] bg-[#0b0d0e] overflow-hidden relative shadow-inner">
               <Image
-                src="/screenshots/app-strict-lock.png"
+                src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/screenshots/app-strict-lock.png`}
                 alt="Solbrim Strict Lock configuration screen"
                 fill
                 sizes="(max-width: 768px) 230px, 250px"

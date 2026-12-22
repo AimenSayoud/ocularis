@@ -136,7 +136,7 @@ export function WellbeingSection() {
               <div className="absolute top-3.5 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-black border border-[#2a2e30] z-20 shadow-inner" />
               <div className="w-full h-full rounded-[32px] bg-[#0b0d0e] overflow-hidden relative shadow-inner">
                 <Image
-                  src="/screenshots/app-eye-rest.png"
+                  src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/screenshots/app-eye-rest.png`}
                   alt="Solbrim 20-20-20 Eye Rest and Compliance tracking screen"
                   fill
                   sizes="(max-width: 768px) 240px, 260px"

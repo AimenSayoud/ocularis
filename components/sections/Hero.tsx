@@ -2,7 +2,7 @@
 
 import React from 'react'
 import Image from 'next/image'
-import { ArrowUpRight, Download, ShieldCheck, Sparkles, Smartphone, Eye, Headphones } from 'lucide-react'
+import { ArrowUpRight, Download, ShieldCheck, Sparkles, Smartphone, Sun, Headphones } from 'lucide-react'
 
 interface HeroProps {
   androidHref: string
@@ -94,7 +94,7 @@ export function Hero({ androidHref, apkHref, onOpenIosModal }: HeroProps) {
 
           <div className="hidden md:flex absolute right-0 lg:-right-4 bottom-20 z-20 items-center gap-2.5 px-3.5 py-2 rounded-2xl bg-[var(--card)]/90 backdrop-blur-md border border-[var(--border)] shadow-xl animate-in fade-in slide-in-from-right-4 duration-500">
             <div className="w-7 h-7 rounded-xl bg-teal-500/15 flex items-center justify-center text-teal-400">
-              <Eye className="w-3.5 h-3.5" />
+              <Sun className="w-3.5 h-3.5" />
             </div>
             <div>
               <div className="text-[11px] font-semibold text-[var(--foreground)]">20-20-20 Eye Care</div>
@@ -110,7 +110,7 @@ export function Hero({ androidHref, apkHref, onOpenIosModal }: HeroProps) {
             {/* Screen Viewport with Real App Screenshot */}
             <div className="w-full h-full rounded-[32px] bg-[#0b0d0e] border border-[#1f2325] overflow-hidden relative shadow-inner">
               <Image
-                src="/screenshots/app-today.png"
+                src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/screenshots/app-today.png`}
                 alt="Solbrim Android App Home Screen showing screen time ring, positive commitments, and eye care toggle"
                 fill
                 sizes="(max-width: 768px) 240px, 260px"
