@@ -130,7 +130,7 @@ export function Hero({ androidHref, apkHref, onOpenIosModal }: HeroProps) {
             </div>
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[var(--card)]/90 backdrop-blur-md border border-[var(--border)] shadow-xs">
               <div className="w-5 h-5 rounded-lg bg-teal-500/15 flex items-center justify-center text-teal-400 shrink-0">
-                <Eye className="w-3 h-3" />
+                <Sun className="w-3 h-3" />
               </div>
               <div className="text-[11px] font-medium text-[var(--foreground)]">20-20-20 Eye Care</div>
             </div>
